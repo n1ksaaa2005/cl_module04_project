@@ -1,0 +1,11 @@
+{
+  "python": "3.10.6 (tags/v3.10.6:9c7b4bd, Aug  1 2022, 21:53:49) [MSC v.1932 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "tools": {
+    "pymorphy3": "2.0.6",
+    "spacy": "3.8.18",
+    "pymystem3": "0.2.0",
+    "ru-core-news-sm": "3.8.0"
+  },
+  "mystem_binary_sha256": "b3f68ada9f49c0dbe3deaf1d2d52d0ede5671255c980aa7f89d3e07763f449f2"
+}
