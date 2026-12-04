@@ -1,0 +1,5 @@
+case_id,tool,target,before_lemma,before_upos,after_lemma,after_upos,reason,fallback_source
+m25,spacy,по-новому,,X,по-новому,ADV,TARGET_NOT_ALIGNED,pymorphy3
+m26,spacy,Научно-технический,,X,научно-технический,ADJ,TARGET_NOT_ALIGNED,pymorphy3
+m32,spacy,телеграм-ботик,,X,телеграм-ботик,NOUN,TARGET_NOT_ALIGNED,pymorphy3
+m32,mystem,телеграм-ботик,,X,телеграм-ботик,NOUN,TARGET_NOT_ALIGNED,pymorphy3
