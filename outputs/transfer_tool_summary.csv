@@ -1,0 +1,4 @@
+tool,n_fixed,lemma_accuracy,upos_accuracy,joint_accuracy,tool_failures,alignment_failures
+mystem,8,0.625,0.625,0.5,0,1
+pymorphy3,8,0.875,0.75,0.75,0,0
+spacy,8,0.375,0.5,0.375,0,2
